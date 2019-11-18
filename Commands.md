@@ -9,3 +9,7 @@
 
 > ### Clear console
 > .clearconsole
+
+> ### Spawn Creature
+> .spawn **PREFAB_NAME**
+> Prefab must be without spaces in the name.
